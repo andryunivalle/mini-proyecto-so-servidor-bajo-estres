@@ -1,0 +1,15 @@
+PRUEBA 2: QUERY FLOOD
+Fecha: 18/12/2026
+
+Conexiones: 2
+Duración: 5 segundos
+
+Operaciones exitosas: 248
+Operaciones fallidas: 0
+Operaciones por segundo: 49.6
+
+Estado final: Prueba completada
+
+Análisis:
+PostgreSQL ejecutó 248 operaciones de consulta y agregación
+durante 5 segundos, sin registrar operaciones fallidas.

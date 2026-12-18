@@ -1,0 +1,26 @@
+PRUEBA COMBINADA - RONDA 1
+Fecha: 18/12/2026
+Duración: 30 segundos
+
+HTTP Flood:
+Exitosas: 900
+Fallidas: 2
+
+Query Flood:
+Exitosas: 953
+Fallidas: 0
+
+Insert Flood:
+Insertados: 155850
+Fallidas: 0
+
+Lock Contention:
+Exitosas: 123
+Fallidas: 0
+
+Monitoreo:
+Carga promedio: 0.53
+Memoria utilizada: 1700.6 MB de 3781.7 MB
+Memoria utilizada: 45%
+Conexiones PostgreSQL: 1 activa de 4 totales
+Memoria proceso web: 363.9 MB

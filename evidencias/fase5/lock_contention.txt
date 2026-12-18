@@ -1,0 +1,15 @@
+PRUEBA 4: LOCK CONTENTION
+Fecha: 18/12/2026
+
+Conexiones: 2
+Duración: 5 segundos
+
+Operaciones exitosas: 23
+Operaciones fallidas: 0
+
+Estado final: Prueba completada
+
+Análisis:
+El sistema completó 23 operaciones relacionadas con
+transacciones que compiten por bloqueos de registros,
+sin registrar operaciones fallidas.

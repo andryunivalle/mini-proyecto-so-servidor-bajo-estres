@@ -1,0 +1,37 @@
+FASE 6 - OPTIMIZACION DEL SERVIDOR
+
+Fecha: 18 de diciembre de 2026
+
+OPTIMIZACION APLICADA:
+Se limitó el consumo de CPU del contenedor JupyterLab de 1.5 a 1 núcleo,
+mediante el comando:
+docker update --cpus 1.0 servidor_estres_jupyter
+
+VERIFICACION:
+CPU disponibles: 1000000000 nanocpus (1 núcleo).
+
+ESTADO DE LOS CONTENEDORES DESPUES DEL AJUSTE:
+
+Servidor web:
+Memoria: 324.4 MiB / 768 MiB (42.24%).
+
+JupyterLab:
+Memoria: 386.3 MiB / 1 GiB (37.72%).
+
+pgAdmin:
+Memoria: 204.1 MiB / 256 MiB (79.71%).
+
+PostgreSQL:
+Memoria: 93.91 MiB / 512 MiB (18.34%).
+
+ANALISIS:
+Se estableció un límite de CPU de un núcleo para JupyterLab con el
+objetivo de controlar el consumo de recursos durante el entrenamiento
+de inteligencia artificial y reservar capacidad para los demás servicios.
+
+La verificación confirmó que el límite fue aplicado y que los cuatro
+contenedores permanecieron operativos.
+
+Este ajuste corresponde a una optimización de aislamiento de recursos.
+No se afirma una mejora cuantificada del rendimiento porque no se
+realizó una medición comparativa antes y después bajo la misma carga.

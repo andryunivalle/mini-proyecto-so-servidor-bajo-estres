@@ -1,0 +1,16 @@
+PRUEBA 3: INSERT FLOOD
+Fecha: 18/12/2026
+
+Conexiones: 2
+Duración: 5 segundos
+Lote: 10
+
+Registros insertados: 19700
+Inserciones fallidas: 0
+Velocidad promedio: 3940 registros por segundo
+
+Estado final: Prueba completada
+
+Análisis:
+PostgreSQL logró insertar 19700 registros durante 5 segundos,
+sin registrar inserciones fallidas.

@@ -1,0 +1,15 @@
+PRUEBA 1: HTTP FLOOD
+Fecha: 18/12/2026
+
+Conexiones: 2
+Duración configurada: 5 segundos
+
+Solicitudes exitosas: 91
+Solicitudes fallidas: 0
+Solicitudes por segundo: 18.19
+
+Estado final: En espera
+
+Análisis:
+El servidor procesó 91 solicitudes HTTP exitosamente,
+sin registrar solicitudes fallidas durante la prueba.
