@@ -1,0 +1,66 @@
+services:
+
+  postgres:
+    image: postgres:16
+    container_name: servidor_estres_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: servidor_estres
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    mem_limit: 512m
+    cpus: 1.0
+
+  pgadmin:
+    image: dpage/pgadmin4
+    container_name: servidor_estres_pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@servidor.com
+      PGADMIN_DEFAULT_PASSWORD: admin123
+    ports:
+      - "5050:80"
+    depends_on:
+      - postgres
+    mem_limit: 256m
+    cpus: 0.5
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: servidor_estres_web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      DATABASE_URL: postgresql://admin:admin123@postgres:5432/servidor_estres
+      NODE_ENV: development
+    depends_on:
+      - postgres
+    mem_limit: 768m
+    cpus: 1.0
+
+  jupyter:
+    build:
+      context: ./jupyter
+      dockerfile: Dockerfile
+    container_name: servidor_estres_jupyter
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8888:8888"
+    volumes:
+      - ./jupyter:/workspace
+    environment:
+      OMP_NUM_THREADS: 2
+      MKL_NUM_THREADS: 2
+      OPENBLAS_NUM_THREADS: 2
+    mem_limit: 1g
+    cpus: 1.5
+
+volumes:
+  postgres_data:

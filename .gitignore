@@ -1,0 +1,30 @@
+# Entornos virtuales
+entorno_ia/
+.venv/
+venv/
+
+# Variables de entorno y contraseñas
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Next.js
+node_modules/
+.next/
+out/
+dist/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos temporales
+*.log
+
+# Archivos temporales de TypeScript
+*.tsbuildinfo
